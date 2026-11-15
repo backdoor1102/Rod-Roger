@@ -22,7 +22,7 @@ html {
 
 body {
   margin: 0;
-  font-family: "DM Sans", sans-serif;
+  font-family: "Montserrat", sans-serif;
   background:
     radial-gradient(ellipse at 82% 4%, rgba(255, 48, 61, 0.24), transparent 32%),
     linear-gradient(180deg, #100709 0%, #170a0d 100%);
@@ -395,9 +395,10 @@ img {
 
 .album-meta h3 {
   margin: 0;
-  font-family: "Bebas Neue", Impact, sans-serif;
-  font-size: 2.4rem;
-  letter-spacing: 0.03em;
+  font-family: "Oswald", sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
   line-height: 1;
   text-transform: uppercase;
 }
@@ -426,10 +427,11 @@ img {
 .two-col h2,
 .section h2 {
   margin: 0;
-  font-family: "Bebas Neue", Impact, sans-serif;
-  font-size: clamp(3rem, 6vw, 5rem);
-  letter-spacing: 0.015em;
-  line-height: 0.96;
+  font-family: "Oswald", sans-serif;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
   text-transform: uppercase;
 }
 
@@ -465,9 +467,9 @@ img {
 
 .feature-card h3 {
   margin: 18px 0 10px;
-  font-family: "Bebas Neue", Impact, sans-serif;
-  font-size: 2rem;
-  font-weight: 400;
+  font-family: "Oswald", sans-serif;
+  font-size: 1.65rem;
+  font-weight: 500;
   letter-spacing: 0.03em;
   text-transform: uppercase;
 }
@@ -520,9 +522,9 @@ img {
 
 .show-item h3 {
   margin: 0;
-  font-family: "Bebas Neue", Impact, sans-serif;
-  font-size: 1.8rem;
-  font-weight: 400;
+  font-family: "Oswald", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
   letter-spacing: 0.02em;
   text-transform: uppercase;
 }
@@ -601,8 +603,9 @@ img {
 
 .socials svg {
   display: block;
-  width: 22px;
-  height: 22px;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
 }
 
 @media (max-width: 900px) {
