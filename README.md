@@ -1,2 +1,2 @@
-# rod-rogers-website
+# Rod Roger
 A musician portfolio website project
