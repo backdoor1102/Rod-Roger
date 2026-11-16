@@ -470,7 +470,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const selectedLanguage = translations[language] ? language : defaultLanguage;
     const dictionary = translations[selectedLanguage] || translations[defaultLanguage];
     document.documentElement.lang = selectedLanguage;
-    localStorage.setItem("preferredLanguage", defaultLanguage);
 
     if (languageSelect) {
       languageSelect.value = selectedLanguage;
@@ -502,14 +501,15 @@ document.addEventListener("DOMContentLoaded", () => {
     footer.textContent = `© ${year} Rod Roger`;
   }
 
-  localStorage.setItem("preferredLanguage", defaultLanguage);
   if (languageSelect) {
     languageSelect.value = defaultLanguage;
   }
   applyLanguage(defaultLanguage);
 
-  const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)
-    || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const isMobile = navigator.userAgentData?.mobile === true
+    || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)
+    || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)
+    || window.matchMedia?.("(pointer: coarse)")?.matches === true;
   const appOpenDialog = document.querySelector(".app-open-dialog");
   const appOpenYes = document.getElementById("app-open-yes");
   const appOpenNo = document.getElementById("app-open-no");
