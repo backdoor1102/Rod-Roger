@@ -608,6 +608,38 @@ img {
   flex: 0 0 24px;
 }
 
+.app-open-dialog {
+  width: min(420px, calc(100% - 32px));
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel-strong);
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+
+.app-open-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.app-open-dialog h2 {
+  margin: 0 0 24px;
+  font-family: "Oswald", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.app-open-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.app-open-actions .btn {
+  width: auto;
+}
+
 @media (max-width: 900px) {
   .hero-grid,
   .two-col,

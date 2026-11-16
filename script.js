@@ -1,6 +1,9 @@
 const translations = {
   en: {
     "ui.languageLabel": "Language",
+    "social.openApp": "Open in app?",
+    "social.yes": "Yes",
+    "social.no": "No",
     "nav.about": "About",
     "nav.music": "Music",
     "nav.shows": "Shows",
@@ -41,6 +44,9 @@ const translations = {
   },
   ja: {
     "ui.languageLabel": "言語",
+    "social.openApp": "アプリを開きますか？",
+    "social.yes": "はい",
+    "social.no": "いいえ",
     "nav.about": "紹介",
     "nav.music": "音楽",
     "nav.shows": "ライブ",
@@ -81,6 +87,9 @@ const translations = {
   },
   es: {
     "ui.languageLabel": "Idioma",
+    "social.openApp": "¿Abrir en la aplicación?",
+    "social.yes": "Sí",
+    "social.no": "No",
     "nav.about": "Sobre",
     "nav.music": "Música",
     "nav.shows": "Shows",
@@ -121,6 +130,9 @@ const translations = {
   },
   fr: {
     "ui.languageLabel": "Langue",
+    "social.openApp": "Ouvrir dans l’application ?",
+    "social.yes": "Oui",
+    "social.no": "Non",
     "nav.about": "À propos",
     "nav.music": "Musique",
     "nav.shows": "Shows",
@@ -161,6 +173,9 @@ const translations = {
   },
   ko: {
     "ui.languageLabel": "언어",
+    "social.openApp": "앱에서 여시겠습니까?",
+    "social.yes": "예",
+    "social.no": "아니요",
     "nav.about": "소개",
     "nav.music": "음악",
     "nav.shows": "공연",
@@ -201,6 +216,9 @@ const translations = {
   },
   zh: {
     "ui.languageLabel": "语言",
+    "social.openApp": "要在应用中打开吗？",
+    "social.yes": "是",
+    "social.no": "否",
     "nav.about": "关于",
     "nav.music": "音乐",
     "nav.shows": "演出",
@@ -241,6 +259,9 @@ const translations = {
   },
   it: {
     "ui.languageLabel": "Lingua",
+    "social.openApp": "Aprire nell’app?",
+    "social.yes": "Sì",
+    "social.no": "No",
     "nav.about": "Chi siamo",
     "nav.music": "Musica",
     "nav.shows": "Concerti",
@@ -281,6 +302,9 @@ const translations = {
   },
   de: {
     "ui.languageLabel": "Sprache",
+    "social.openApp": "In der App öffnen?",
+    "social.yes": "Ja",
+    "social.no": "Nein",
     "nav.about": "Über uns",
     "nav.music": "Musik",
     "nav.shows": "Shows",
@@ -321,6 +345,9 @@ const translations = {
   },
   ru: {
     "ui.languageLabel": "Язык",
+    "social.openApp": "Открыть в приложении?",
+    "social.yes": "Да",
+    "social.no": "Нет",
     "nav.about": "О нас",
     "nav.music": "Музыка",
     "nav.shows": "Выступления",
@@ -361,6 +388,9 @@ const translations = {
   },
   pl: {
     "ui.languageLabel": "Język",
+    "social.openApp": "Otworzyć w aplikacji?",
+    "social.yes": "Tak",
+    "social.no": "Nie",
     "nav.about": "O nas",
     "nav.music": "Muzyka",
     "nav.shows": "Występy",
@@ -477,5 +507,80 @@ document.addEventListener("DOMContentLoaded", () => {
     languageSelect.value = defaultLanguage;
   }
   applyLanguage(defaultLanguage);
+
+  const isMobile = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)
+    || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const appOpenDialog = document.querySelector(".app-open-dialog");
+  const appOpenYes = document.getElementById("app-open-yes");
+  const appOpenNo = document.getElementById("app-open-no");
+  const socialAppUrls = {
+    x: "twitter://user?screen_name=rodolforoger",
+    instagram: "instagram://user?username=rodolforoger",
+    facebook: "fb://facewebmodal/f?href=https%3A%2F%2Fwww.facebook.com%2Frodolfooroger%2F",
+    tiktok: "https://www.tiktok.com/@rodolfooroger",
+    youtube: "vnd.youtube://channel/UCjJIBfgK4zft46tkVBHlA8A",
+    spotify: "spotify:artist:5Nd9oB3VDmmaDsqJY4BOpJ",
+    appleMusic: "music://music.apple.com/ca/artist/rodolfo-roger/1469655953",
+    soundcloud: "https://soundcloud.com/rodolforoger",
+    deezer: "deezer://www.deezer.com/artist/85459882"
+  };
+  let pendingSocialLink = null;
+  let appLaunchPending = false;
+  let appLaunchDetected = false;
+
+  if (appOpenDialog && appOpenYes && appOpenNo) {
+    document.querySelectorAll(".socials a[data-platform]").forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (!isMobile || !socialAppUrls[link.dataset.platform]) {
+          return;
+        }
+
+        event.preventDefault();
+        pendingSocialLink = link;
+        appOpenDialog.showModal();
+      });
+    });
+
+    appOpenYes.addEventListener("click", () => {
+      if (!pendingSocialLink) {
+        return;
+      }
+
+      const link = pendingSocialLink;
+      pendingSocialLink = null;
+      appOpenDialog.close();
+      appLaunchDetected = false;
+      appLaunchPending = true;
+      window.location.href = socialAppUrls[link.dataset.platform];
+
+      window.setTimeout(() => {
+        if (appLaunchPending && !appLaunchDetected && document.visibilityState === "visible") {
+          window.location.href = link.href;
+        }
+        appLaunchPending = false;
+      }, 1500);
+    });
+
+    appOpenNo.addEventListener("click", () => {
+      if (!pendingSocialLink) {
+        return;
+      }
+
+      const webUrl = pendingSocialLink.href;
+      pendingSocialLink = null;
+      appOpenDialog.close();
+      window.open(webUrl, "_blank", "noopener,noreferrer");
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (appLaunchPending && document.visibilityState === "hidden") {
+        appLaunchDetected = true;
+      }
+    });
+
+    appOpenDialog.addEventListener("cancel", () => {
+      pendingSocialLink = null;
+    });
+  }
 
 });
