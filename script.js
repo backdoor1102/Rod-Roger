@@ -1,9 +1,6 @@
 const translations = {
   en: {
     "ui.languageLabel": "Language",
-    "social.openApp": "Open in app?",
-    "social.yes": "Yes",
-    "social.no": "No",
     "nav.about": "About",
     "nav.music": "Music",
     "nav.shows": "Shows",
@@ -27,7 +24,7 @@ const translations = {
     "music.title": "Latest sound",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "A cinematic dance-floor single that captures city energy and emotional depth.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "A warm, romantic R&B moment shaped by layered melodies and soulful textures.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "An uplift-driven live anthem built for movement, rhythm, and unforgettable nights.",
@@ -44,9 +41,6 @@ const translations = {
   },
   ja: {
     "ui.languageLabel": "言語",
-    "social.openApp": "アプリを開きますか？",
-    "social.yes": "はい",
-    "social.no": "いいえ",
     "nav.about": "紹介",
     "nav.music": "音楽",
     "nav.shows": "ライブ",
@@ -70,7 +64,7 @@ const translations = {
     "music.title": "最新のサウンド",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "街のエネルギーと感情を描いた、シネマティックなダンスフロア・シングル。",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "重ねたメロディとソウルフルな質感が、温かくロマンティックなR&Bを生み出します。",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "動きとリズムに乗せて心を揺さぶる、ライブ向けのエネルギッシュなナンバー。",
@@ -87,9 +81,6 @@ const translations = {
   },
   es: {
     "ui.languageLabel": "Idioma",
-    "social.openApp": "¿Abrir en la aplicación?",
-    "social.yes": "Sí",
-    "social.no": "No",
     "nav.about": "Sobre",
     "nav.music": "Música",
     "nav.shows": "Shows",
@@ -113,7 +104,7 @@ const translations = {
     "music.title": "Último sonido",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "Un sencillo cinematográfico para pista de baile que captura la energía y la profundidad emocional de la ciudad.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "Un momento R&B cálido y romántico moldeado por melodías superpuestas y texturas soul.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "Un himno vivo y energético pensado para el movimiento, el ritmo y las noches inolvidables.",
@@ -130,9 +121,6 @@ const translations = {
   },
   fr: {
     "ui.languageLabel": "Langue",
-    "social.openApp": "Ouvrir dans l’application ?",
-    "social.yes": "Oui",
-    "social.no": "Non",
     "nav.about": "À propos",
     "nav.music": "Musique",
     "nav.shows": "Shows",
@@ -156,7 +144,7 @@ const translations = {
     "music.title": "Dernier son",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "Un single cinématographique de dancefloor qui capture l'énergie de la ville et la profondeur émotionnelle.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "Un moment R&B chaleureux et romantique façonné par des mélodies superposées et des textures soul.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "Un hymne live énergique conçu pour le mouvement, le rythme et les nuits inoubliables.",
@@ -173,9 +161,6 @@ const translations = {
   },
   ko: {
     "ui.languageLabel": "언어",
-    "social.openApp": "앱에서 여시겠습니까?",
-    "social.yes": "예",
-    "social.no": "아니요",
     "nav.about": "소개",
     "nav.music": "음악",
     "nav.shows": "공연",
@@ -199,7 +184,7 @@ const translations = {
     "music.title": "최신 사운드",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "도시의 에너지와 감정을 담아낸 시네마틱한 댄스플로어 싱글입니다.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "겹겹이 쌓인 멜로디와 소울풀한 텍스처가 만드는 따뜻하고 로맨틱한 R&B 순간입니다.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "움직임, 리듬, 잊을 수 없는 밤을 위해 만든 에너지 넘치는 라이브 안테나입니다.",
@@ -216,9 +201,6 @@ const translations = {
   },
   zh: {
     "ui.languageLabel": "语言",
-    "social.openApp": "要在应用中打开吗？",
-    "social.yes": "是",
-    "social.no": "否",
     "nav.about": "关于",
     "nav.music": "音乐",
     "nav.shows": "演出",
@@ -242,7 +224,7 @@ const translations = {
     "music.title": "最新作品",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "一首捕捉城市能量与情感深度的电影感舞池单曲。",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "由层层旋律与灵魂质感塑造出的温暖浪漫R&B时刻。",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "一首为动感、节奏和难忘夜晚打造的高能现场主题曲。",
@@ -259,9 +241,6 @@ const translations = {
   },
   it: {
     "ui.languageLabel": "Lingua",
-    "social.openApp": "Aprire nell’app?",
-    "social.yes": "Sì",
-    "social.no": "No",
     "nav.about": "Chi siamo",
     "nav.music": "Musica",
     "nav.shows": "Concerti",
@@ -285,7 +264,7 @@ const translations = {
     "music.title": "Ultimo sound",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "Un singolo cinematografico da dancefloor che cattura l'energia urbana e la profondità emotiva.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "Un momento R&B caldo e romantico modellato da melodie stratificate e texture soul.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "Un inno live energico costruito su movimento, ritmo e notti indimenticabili.",
@@ -302,9 +281,6 @@ const translations = {
   },
   de: {
     "ui.languageLabel": "Sprache",
-    "social.openApp": "In der App öffnen?",
-    "social.yes": "Ja",
-    "social.no": "Nein",
     "nav.about": "Über uns",
     "nav.music": "Musik",
     "nav.shows": "Shows",
@@ -328,7 +304,7 @@ const translations = {
     "music.title": "Neueste Klänge",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "Eine cinematische Dancefloor-Single, die die Stadtenergie und emotionale Tiefe einfängt.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "Ein warmes, romantisches R&B-Moment aus überlagerten Melodien und souligen Texturen.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "Ein energischer Live-Hymne für Bewegung, Rhythmus und unvergessliche Nächte.",
@@ -345,9 +321,6 @@ const translations = {
   },
   ru: {
     "ui.languageLabel": "Язык",
-    "social.openApp": "Открыть в приложении?",
-    "social.yes": "Да",
-    "social.no": "Нет",
     "nav.about": "О нас",
     "nav.music": "Музыка",
     "nav.shows": "Выступления",
@@ -371,7 +344,7 @@ const translations = {
     "music.title": "Последний звук",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "Кинематографический танцевальный сингл, в котором запечатлены энергия города и эмоциональная глубина.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "Тёплый, романтичный R&B-эпизод, созданный из наложенных мелодий и soulful текстур.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "Энергичный живой гимн для движения, ритма и незабываемых ночей.",
@@ -388,9 +361,6 @@ const translations = {
   },
   pl: {
     "ui.languageLabel": "Język",
-    "social.openApp": "Otworzyć w aplikacji?",
-    "social.yes": "Tak",
-    "social.no": "Nie",
     "nav.about": "O nas",
     "nav.music": "Muzyka",
     "nav.shows": "Występy",
@@ -414,7 +384,7 @@ const translations = {
     "music.title": "Najnowszy dźwięk",
     "track.oneTitle": "In the Middle of The Day",
     "track.oneText": "Cinematiczny singiel klubowy, który uchwyca energię miasta i emocjonalną głębię.",
-    "track.twoTitle": "Afterglow",
+    "track.twoTitle": "Goodbye, Lola!",
     "track.twoText": "Ciepły, romantyczny moment R&B stworzony z nakładanych melodii i soulowych faktur.",
     "track.threeTitle": "Neon Pulse",
     "track.threeText": "Energetyczny hymn live stworzony do ruchu, rytmu i niezapomnianych nocy.",
@@ -510,9 +480,6 @@ document.addEventListener("DOMContentLoaded", () => {
     || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)
     || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)
     || window.matchMedia?.("(pointer: coarse)")?.matches === true;
-  const appOpenDialog = document.querySelector(".app-open-dialog");
-  const appOpenYes = document.getElementById("app-open-yes");
-  const appOpenNo = document.getElementById("app-open-no");
   const socialAppUrls = {
     x: "twitter://user?screen_name=rodolforoger",
     instagram: "instagram://user?username=rodolforoger",
@@ -524,63 +491,38 @@ document.addEventListener("DOMContentLoaded", () => {
     soundcloud: "https://soundcloud.com/rodolforoger",
     deezer: "deezer://www.deezer.com/artist/85459882"
   };
-  let pendingSocialLink = null;
   let appLaunchPending = false;
   let appLaunchDetected = false;
 
-  if (appOpenDialog && appOpenYes && appOpenNo) {
-    document.querySelectorAll(".socials a[data-platform]").forEach((link) => {
-      link.addEventListener("click", (event) => {
-        if (!isMobile || !socialAppUrls[link.dataset.platform]) {
-          return;
-        }
-
-        event.preventDefault();
-        pendingSocialLink = link;
-        appOpenDialog.showModal();
-      });
-    });
-
-    appOpenYes.addEventListener("click", () => {
-      if (!pendingSocialLink) {
+  document.querySelectorAll(".socials a[data-platform]").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      const appUrl = socialAppUrls[link.dataset.platform];
+      if (!isMobile || !appUrl) {
         return;
       }
 
-      const link = pendingSocialLink;
-      pendingSocialLink = null;
-      appOpenDialog.close();
+      if (appUrl.startsWith("https://")) {
+        return;
+      }
+
+      event.preventDefault();
       appLaunchDetected = false;
       appLaunchPending = true;
-      window.location.href = socialAppUrls[link.dataset.platform];
+      window.location.href = appUrl;
 
       window.setTimeout(() => {
         if (appLaunchPending && !appLaunchDetected && document.visibilityState === "visible") {
           window.location.href = link.href;
         }
         appLaunchPending = false;
-      }, 1500);
+      }, 2000);
     });
+  });
 
-    appOpenNo.addEventListener("click", () => {
-      if (!pendingSocialLink) {
-        return;
-      }
-
-      const webUrl = pendingSocialLink.href;
-      pendingSocialLink = null;
-      appOpenDialog.close();
-      window.open(webUrl, "_blank", "noopener,noreferrer");
-    });
-
-    document.addEventListener("visibilitychange", () => {
-      if (appLaunchPending && document.visibilityState === "hidden") {
-        appLaunchDetected = true;
-      }
-    });
-
-    appOpenDialog.addEventListener("cancel", () => {
-      pendingSocialLink = null;
-    });
-  }
+  document.addEventListener("visibilitychange", () => {
+    if (appLaunchPending && document.visibilityState === "hidden") {
+      appLaunchDetected = true;
+    }
+  });
 
 });
