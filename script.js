@@ -1,14 +1,15 @@
 const translations = {
   en: {
     "ui.languageLabel": "Language",
-    "nav.about": "About",
+    "listen.choosePlatform": "Choose a platform",
+    "listen.back": "Back to music",
+    "listen.notFound": "Track not found",
     "nav.music": "Music",
+    "nav.video": "Video",
     "nav.shows": "Shows",
-    "nav.contact": "Contact",
-    "cta.bookNow": "Book Now",
     "hero.eyebrow": "TORONTO • LIVE • ORIGINAL",
     "hero.title": "Sound that moves the city.",
-    "hero.lead": "Rod Roger is a Toronto-based musician and producer. Blending soulful vocals with uplifting beats to create original music that resonates in clubs and on streaming platforms.",
+    "hero.lead": "Rod Roger is a Toronto-based independent singer-songwriter and producer who blends energetic rock and roll with intimate acoustic music through both studio releases and local live performances.",
     "hero.listenNow": "Listen Now",
     "hero.live": "Live",
     "stats.years": "Years creating",
@@ -17,38 +18,35 @@ const translations = {
     "release.label": "NEW RELEASE",
     "release.title": "In the Middle of The Day",
     "release.status": "Out now",
-    "about.tag": "About",
-    "about.title": "City nights, raw emotion, and unforgettable rhythm.",
-    "about.text": "We turn the pulse of Toronto into music with depth, movement, and feeling.<br />Rod Roger creates immersive experiences through concerts, events, and collaborations that connect with audiences on an emotional level.",
     "music.tag": "Music",
-    "music.title": "Latest sound",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "A cinematic dance-floor single that captures city energy and emotional depth.",
+    "track.oneText": "A cinematic single that captures both vibrant city energy and emotional depth",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "A warm, romantic R&B moment shaped by layered melodies and soulful textures.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "An uplift-driven live anthem built for movement, rhythm, and unforgettable nights.",
+    "track.twoText": "energetic rock song that captures the emotional struggle and eventual empowerment of walking away from a past relationship.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "A rock and roll single that highlights his straightforward songwriting and narrative style",
+    "video.tag": "Video",
+    "video.previous": "Previous video",
+    "video.next": "Next video",
     "shows.tag": "Shows",
     "shows.title": "Live",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Doors 8:00 PM",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "Live Session",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Featured Artist",
-    "contact.tag": "Contact",
-    "contact.title": "Bookings, collaborations, and live requests."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "TICKET 15$",
+    "show.paintedLadyDoors": "Door 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   ja: {
     "ui.languageLabel": "言語",
-    "nav.about": "紹介",
+    "listen.choosePlatform": "再生するサイトを選択",
+    "listen.back": "音楽に戻る",
+    "listen.notFound": "曲が見つかりません",
     "nav.music": "音楽",
+    "nav.video": "動画",
     "nav.shows": "ライブ",
-    "nav.contact": "お問い合わせ",
-    "cta.bookNow": "予約する",
     "hero.eyebrow": "トロント • ライブ • オリジナル",
     "hero.title": "街を動かすサウンド。",
-    "hero.lead": "Rod Roger はトロントを拠点に活動するミュージシャン兼プロデューサー。ソウルフルなボーカルと明るいビートを融合し、クラブやストリーミングで心に響くオリジナル音楽を生み出します。",
+    "hero.lead": "Rod Rogerはトロントを拠点に活動するインディペンデントのシンガーソングライター兼プロデューサー。エネルギッシュなロックンロールと親密なアコースティック音楽を、スタジオ作品と地元でのライブパフォーマンスの両方を通じて届けています。",
     "hero.listenNow": "聴く",
     "hero.live": "ライブ",
     "stats.years": "活動年数",
@@ -57,38 +55,35 @@ const translations = {
     "release.label": "新作",
     "release.title": "In the Middle of The Day",
     "release.status": "配信中",
-    "about.tag": "紹介",
-    "about.title": "夜の街、感情、そして忘れられないリズム。",
-    "about.text": "トロントの鼓動を、深く、躍動感と感情を持つ音楽へと変えます。<br />Rod Roger は、コンサートやイベント、コラボレーションを通じて、観客の心に残る体験を届けます。",
     "music.tag": "音楽",
-    "music.title": "最新のサウンド",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "街のエネルギーと感情を描いた、シネマティックなダンスフロア・シングル。",
+    "track.oneText": "活気あふれる街のエネルギーと、心の奥行きをともに描き出すシネマティックなシングル。",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "重ねたメロディとソウルフルな質感が、温かくロマンティックなR&Bを生み出します。",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "動きとリズムに乗せて心を揺さぶる、ライブ向けのエネルギッシュなナンバー。",
+    "track.twoText": "過去の恋愛から離れるまでの感情的な葛藤と、やがて自分らしさを取り戻す姿を描いたエネルギッシュなロックソングです。",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "飾らないソングライティングと物語性のあるスタイルが際立つ、ロックンロールのシングル。",
+    "video.tag": "ビデオ",
+    "video.previous": "前の動画",
+    "video.next": "次の動画",
     "shows.tag": "ライブ",
     "shows.title": "ライブ",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "開場 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "ライブセッション",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "特別出演",
-    "contact.tag": "お問い合わせ",
-    "contact.title": "出演依頼、コラボレーション、ライブのご相談。"
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "チケット 15$",
+    "show.paintedLadyDoors": "開場 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   es: {
     "ui.languageLabel": "Idioma",
-    "nav.about": "Sobre",
+    "listen.choosePlatform": "Elige una plataforma",
+    "listen.back": "Volver a música",
+    "listen.notFound": "Canción no encontrada",
     "nav.music": "Música",
+    "nav.video": "Vídeo",
     "nav.shows": "Shows",
-    "nav.contact": "Contacto",
-    "cta.bookNow": "Reservar",
     "hero.eyebrow": "TORONTO • EN VIVO • ORIGINAL",
     "hero.title": "Sonido que mueve la ciudad.",
-    "hero.lead": "Rod Roger es un músico y productor de Toronto. Mezcla voces soul con ritmos vibrantes para crear música original que conecta con clubes y plataformas de streaming.",
+    "hero.lead": "Rod Roger es un cantautor y productor independiente de Toronto que combina el enérgico rock and roll con una música acústica íntima, tanto en sus lanzamientos de estudio como en sus actuaciones en vivo locales.",
     "hero.listenNow": "Escuchar",
     "hero.live": "En vivo",
     "stats.years": "Años creando",
@@ -97,38 +92,35 @@ const translations = {
     "release.label": "NUEVO LANZAMIENTO",
     "release.title": "In the Middle of The Day",
     "release.status": "Ya disponible",
-    "about.tag": "Sobre",
-    "about.title": "Noches urbanas, emoción cruda y un ritmo inolvidable.",
-    "about.text": "Convertimos el pulso de Toronto en música con profundidad, movimiento y sentimiento.<br />Rod Roger crea experiencias inmersivas a través de conciertos, eventos y colaboraciones que conectan con la audiencia a nivel emocional.",
     "music.tag": "Música",
-    "music.title": "Último sonido",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "Un sencillo cinematográfico para pista de baile que captura la energía y la profundidad emocional de la ciudad.",
+    "track.oneText": "Un sencillo cinematográfico que captura tanto la vibrante energía de la ciudad como la profundidad emocional.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "Un momento R&B cálido y romántico moldeado por melodías superpuestas y texturas soul.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "Un himno vivo y energético pensado para el movimiento, el ritmo y las noches inolvidables.",
+    "track.twoText": "Una enérgica canción de rock que captura la lucha emocional y el empoderamiento que surgen al dejar atrás una relación pasada.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "Un sencillo de rock and roll que destaca su composición directa y su estilo narrativo.",
+    "video.tag": "Vídeo",
+    "video.previous": "Vídeo anterior",
+    "video.next": "Vídeo siguiente",
     "shows.tag": "Shows",
     "shows.title": "En vivo",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Puertas 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "Sesión en vivo",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Artista destacado",
-    "contact.tag": "Contacto",
-    "contact.title": "Reservas, colaboraciones y solicitudes en vivo."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "Entrada 15$",
+    "show.paintedLadyDoors": "Apertura de puertas 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   fr: {
     "ui.languageLabel": "Langue",
-    "nav.about": "À propos",
+    "listen.choosePlatform": "Choisissez une plateforme",
+    "listen.back": "Retour à la musique",
+    "listen.notFound": "Morceau introuvable",
     "nav.music": "Musique",
+    "nav.video": "Vidéo",
     "nav.shows": "Shows",
-    "nav.contact": "Contact",
-    "cta.bookNow": "Réserver",
     "hero.eyebrow": "TORONTO • LIVE • ORIGINAL",
     "hero.title": "Un son qui fait bouger la ville.",
-    "hero.lead": "Rod Roger est un musicien et producteur basé à Toronto. En associant des voix soul à des rythmes dynamiques, il crée une musique originale qui résonne dans les clubs et sur les plateformes de streaming.",
+    "hero.lead": "Rod Roger est un auteur-compositeur-interprète et producteur indépendant basé à Toronto. Il mêle le rock and roll énergique à une musique acoustique intimiste, aussi bien dans ses sorties studio que lors de concerts locaux.",
     "hero.listenNow": "Écouter",
     "hero.live": "Live",
     "stats.years": "Années de création",
@@ -137,38 +129,35 @@ const translations = {
     "release.label": "NOUVELLE SORTIE",
     "release.title": "In the Middle of The Day",
     "release.status": "Disponible",
-    "about.tag": "À propos",
-    "about.title": "Nuits urbaines, émotions vives et rythme inoubliable.",
-    "about.text": "Nous transformons le rythme de Toronto en musique pleine de profondeur, de mouvement et de feeling.<br />Rod Roger crée des expériences immersives à travers les concerts, événements et collaborations qui touchent le public au plus profond.",
     "music.tag": "Musique",
-    "music.title": "Dernier son",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "Un single cinématographique de dancefloor qui capture l'énergie de la ville et la profondeur émotionnelle.",
+    "track.oneText": "Un single cinématographique qui capture à la fois l’énergie vibrante de la ville et la profondeur émotionnelle.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "Un moment R&B chaleureux et romantique façonné par des mélodies superposées et des textures soul.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "Un hymne live énergique conçu pour le mouvement, le rythme et les nuits inoubliables.",
+    "track.twoText": "Une chanson rock énergique qui capture le combat émotionnel et la force retrouvée lorsqu’on quitte une ancienne relation.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "Un single rock and roll qui met en valeur son écriture directe et son style narratif.",
+    "video.tag": "Vidéo",
+    "video.previous": "Vidéo précédente",
+    "video.next": "Vidéo suivante",
     "shows.tag": "Shows",
     "shows.title": "Live",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Portes 20h00",
-    "show.twoVenue": "Montréal • La Maison",
-    "show.twoDetail": "Session live",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Artiste invité",
-    "contact.tag": "Contact",
-    "contact.title": "Réservations, collaborations et demandes live."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "Billet 15$",
+    "show.paintedLadyDoors": "Ouverture des portes 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   ko: {
     "ui.languageLabel": "언어",
-    "nav.about": "소개",
+    "listen.choosePlatform": "재생할 플랫폼 선택",
+    "listen.back": "음악으로 돌아가기",
+    "listen.notFound": "곡을 찾을 수 없습니다",
     "nav.music": "음악",
+    "nav.video": "비디오",
     "nav.shows": "공연",
-    "nav.contact": "문의",
-    "cta.bookNow": "예약하기",
     "hero.eyebrow": "토론토 • 라이브 • 오리지널",
     "hero.title": "도시를 움직이는 사운드.",
-    "hero.lead": "Rod Roger는 토론토를 기반으로 활동하는 음악가이자 프로듀서입니다. 소울풀한 보컬과 활기찬 비트를 결합해 클럽과 스트리밍 플랫폼에서 공감되는 오리지널 음악을 만듭니다.",
+    "hero.lead": "Rod Roger는 토론토를 기반으로 활동하는 독립 싱어송라이터이자 프로듀서입니다. 스튜디오 음원과 지역 라이브 공연을 통해 에너지 넘치는 로큰롤과 친밀한 어쿠스틱 음악을 선보입니다.",
     "hero.listenNow": "듣기",
     "hero.live": "라이브",
     "stats.years": "활동 연수",
@@ -177,38 +166,35 @@ const translations = {
     "release.label": "신곡",
     "release.title": "In the Middle of The Day",
     "release.status": "출시 중",
-    "about.tag": "소개",
-    "about.title": "도시의 밤, 순수한 감정, 잊을 수 없는 리듬.",
-    "about.text": "토론토의 리듬을 깊이, 움직임, 감정이 담긴 음악으로 바꿉니다.<br />Rod Roger는 콘서트, 이벤트, 협업을 통해 관객의 마음에 남는 경험을 선사합니다.",
     "music.tag": "음악",
-    "music.title": "최신 사운드",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "도시의 에너지와 감정을 담아낸 시네마틱한 댄스플로어 싱글입니다.",
+    "track.oneText": "생동감 넘치는 도시의 에너지와 감정의 깊이를 모두 담아낸 시네마틱한 싱글입니다.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "겹겹이 쌓인 멜로디와 소울풀한 텍스처가 만드는 따뜻하고 로맨틱한 R&B 순간입니다.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "움직임, 리듬, 잊을 수 없는 밤을 위해 만든 에너지 넘치는 라이브 안테나입니다.",
+    "track.twoText": "지난 관계에서 벗어나는 과정의 감정적 갈등과 마침내 되찾는 자신감을 담은 에너지 넘치는 록 곡입니다.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "담백한 작곡과 이야기하듯 풀어내는 스타일이 돋보이는 로큰롤 싱글입니다.",
+    "video.tag": "비디오",
+    "video.previous": "이전 동영상",
+    "video.next": "다음 동영상",
     "shows.tag": "공연",
     "shows.title": "라이브",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "문 열림 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "라이브 세션",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "특별 출연",
-    "contact.tag": "문의",
-    "contact.title": "공연 의뢰, 협업, 라이브 요청을 환영합니다."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "티켓 15$",
+    "show.paintedLadyDoors": "입장 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   zh: {
     "ui.languageLabel": "语言",
-    "nav.about": "关于",
+    "listen.choosePlatform": "选择收听平台",
+    "listen.back": "返回音乐",
+    "listen.notFound": "未找到歌曲",
     "nav.music": "音乐",
+    "nav.video": "视频",
     "nav.shows": "演出",
-    "nav.contact": "联系",
-    "cta.bookNow": "预订",
     "hero.eyebrow": "多伦多 • 现场 • 原创",
     "hero.title": "让城市随之震动的声音。",
-    "hero.lead": "Rod Roger 是一位来自多伦多的音乐人和制作人。将灵魂歌声与鼓舞人心的节奏融为一体，创作出能够在夜店和流媒体平台上产生共鸣的原创音乐。",
+    "hero.lead": "Rod Roger是一位来自多伦多的独立创作歌手和制作人，通过录音室作品和本地现场演出，将充满活力的摇滚乐与亲密细腻的原声音乐融为一体。",
     "hero.listenNow": "立即收听",
     "hero.live": "现场",
     "stats.years": "创作年数",
@@ -217,38 +203,35 @@ const translations = {
     "release.label": "新发行",
     "release.title": "In the Middle of The Day",
     "release.status": "已发布",
-    "about.tag": "关于",
-    "about.title": "城市之夜、原始情绪与难忘节奏。",
-    "about.text": "我们将多伦多的脉搏转化为充满深度、能量与情感的音乐。<br />Rod Roger 通过演唱会、活动和合作，为观众打造沉浸式的情感体验。",
     "music.tag": "音乐",
-    "music.title": "最新作品",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "一首捕捉城市能量与情感深度的电影感舞池单曲。",
+    "track.oneText": "一首电影感十足的单曲，同时捕捉了城市的蓬勃活力与情感深度。",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "由层层旋律与灵魂质感塑造出的温暖浪漫R&B时刻。",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "一首为动感、节奏和难忘夜晚打造的高能现场主题曲。",
+    "track.twoText": "这是一首充满活力的摇滚歌曲，描绘了走出一段过往感情时的内心挣扎，以及最终重获的力量。",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "一首摇滚单曲，展现了他直率的创作方式和叙事风格。",
+    "video.tag": "视频",
+    "video.previous": "上一个视频",
+    "video.next": "下一个视频",
     "shows.tag": "演出",
     "shows.title": "现场",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "入场 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "现场Session",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "特邀艺人",
-    "contact.tag": "联系",
-    "contact.title": "演出预约、合作与现场需求。"
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "门票 15$",
+    "show.paintedLadyDoors": "开门 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   it: {
     "ui.languageLabel": "Lingua",
-    "nav.about": "Chi siamo",
+    "listen.choosePlatform": "Scegli una piattaforma",
+    "listen.back": "Torna alla musica",
+    "listen.notFound": "Brano non trovato",
     "nav.music": "Musica",
+    "nav.video": "Video",
     "nav.shows": "Concerti",
-    "nav.contact": "Contatti",
-    "cta.bookNow": "Prenota",
     "hero.eyebrow": "TORONTO • LIVE • ORIGINAL",
     "hero.title": "Un suono che scuote la città.",
-    "hero.lead": "Rod Roger è un musicista e produttore con sede a Toronto. Unisce voci soul e ritmi coinvolgenti per creare musica originale che fa vibrare club e piattaforme streaming.",
+    "hero.lead": "Rod Roger è un cantautore e produttore indipendente di Toronto che fonde il rock and roll energico con un’intima musica acustica, sia nelle pubblicazioni in studio sia nelle esibizioni dal vivo locali.",
     "hero.listenNow": "Ascolta",
     "hero.live": "Live",
     "stats.years": "Anni di carriera",
@@ -257,38 +240,35 @@ const translations = {
     "release.label": "NUOVA USCITA",
     "release.title": "In the Middle of The Day",
     "release.status": "Disponibile",
-    "about.tag": "Chi siamo",
-    "about.title": "Notti di città, emozione pura e ritmi indimenticabili.",
-    "about.text": "Trasformiamo il battito di Toronto in musica con profondità, movimento e sentimento.<br />Rod Roger crea esperienze coinvolgenti attraverso concerti, eventi e collaborazioni che entrano nel cuore del pubblico.",
     "music.tag": "Musica",
-    "music.title": "Ultimo sound",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "Un singolo cinematografico da dancefloor che cattura l'energia urbana e la profondità emotiva.",
+    "track.oneText": "Un singolo cinematografico che cattura sia la vibrante energia della città sia la profondità emotiva.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "Un momento R&B caldo e romantico modellato da melodie stratificate e texture soul.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "Un inno live energico costruito su movimento, ritmo e notti indimenticabili.",
+    "track.twoText": "Un energico brano rock che racconta la lotta emotiva e la forza ritrovata lasciandosi alle spalle una relazione passata.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "Un singolo rock and roll che mette in risalto la sua scrittura diretta e il suo stile narrativo.",
+    "video.tag": "Video",
+    "video.previous": "Video precedente",
+    "video.next": "Video successivo",
     "shows.tag": "Concerti",
     "shows.title": "Live",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Ingresso 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "Session dal vivo",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Artista ospite",
-    "contact.tag": "Contatti",
-    "contact.title": "Prenotazioni, collaborazioni e richieste live."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "Biglietto 15$",
+    "show.paintedLadyDoors": "Apertura porte 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   de: {
     "ui.languageLabel": "Sprache",
-    "nav.about": "Über uns",
+    "listen.choosePlatform": "Plattform zum Anhören auswählen",
+    "listen.back": "Zurück zur Musik",
+    "listen.notFound": "Song nicht gefunden",
     "nav.music": "Musik",
+    "nav.video": "Video",
     "nav.shows": "Shows",
-    "nav.contact": "Kontakt",
-    "cta.bookNow": "Buchen",
     "hero.eyebrow": "TORONTO • LIVE • ORIGINAL",
     "hero.title": "Sound, der die Stadt bewegt.",
-    "hero.lead": "Rod Roger ist ein in Toronto ansässiger Musiker und Produzent. Er verbindet soulvolle Vocals mit mitreißenden Beats und schafft originale Musik, die Clubs und Streaming-Plattformen gleichermaßen berührt.",
+    "hero.lead": "Rod Roger ist ein unabhängiger Singer-Songwriter und Produzent aus Toronto. Auf Studioveröffentlichungen und bei lokalen Live-Auftritten verbindet er energiegeladenen Rock ’n’ Roll mit intimer Akustikmusik.",
     "hero.listenNow": "Hören",
     "hero.live": "Live",
     "stats.years": "Jahre Erfahrung",
@@ -297,38 +277,35 @@ const translations = {
     "release.label": "NEUE VERÖFFENTLICHUNG",
     "release.title": "In the Middle of The Day",
     "release.status": "Jetzt verfügbar",
-    "about.tag": "Über uns",
-    "about.title": "Stadt-Nächte, rohe Emotion und ein unvergesslicher Rhythmus.",
-    "about.text": "Wir verwandeln den Puls von Toronto in Musik mit Tiefe, Bewegung und Gefühl.<br />Rod Roger schafft immersive Erlebnisse durch Konzerte, Events und Kooperationen, die Menschen emotional berühren.",
     "music.tag": "Musik",
-    "music.title": "Neueste Klänge",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "Eine cinematische Dancefloor-Single, die die Stadtenergie und emotionale Tiefe einfängt.",
+    "track.oneText": "Eine cineastische Single, die sowohl die lebendige Energie der Stadt als auch emotionale Tiefe einfängt.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "Ein warmes, romantisches R&B-Moment aus überlagerten Melodien und souligen Texturen.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "Ein energischer Live-Hymne für Bewegung, Rhythmus und unvergessliche Nächte.",
+    "track.twoText": "Ein energiegeladener Rocksong über den emotionalen Kampf und die neu gewonnene Stärke, eine vergangene Beziehung hinter sich zu lassen.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "Ein Rock-and-Roll-Song, der sein geradliniges Songwriting und seinen erzählerischen Stil hervorhebt.",
+    "video.tag": "Video",
+    "video.previous": "Vorheriges Video",
+    "video.next": "Nächstes Video",
     "shows.tag": "Shows",
     "shows.title": "Live",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Einlass 20:00 Uhr",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "Live Session",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Gastkünstler",
-    "contact.tag": "Kontakt",
-    "contact.title": "Buchungen, Kooperationen und Live-Anfragen."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "Ticket 15$",
+    "show.paintedLadyDoors": "Einlass 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   ru: {
     "ui.languageLabel": "Язык",
-    "nav.about": "О нас",
+    "listen.choosePlatform": "Выберите платформу для прослушивания",
+    "listen.back": "Вернуться к музыке",
+    "listen.notFound": "Песня не найдена",
     "nav.music": "Музыка",
+    "nav.video": "Видео",
     "nav.shows": "Выступления",
-    "nav.contact": "Контакты",
-    "cta.bookNow": "Забронировать",
     "hero.eyebrow": "ТОРОНТО • LIVE • ORIGINAL",
     "hero.title": "Звук, который двигает город.",
-    "hero.lead": "Rod Roger — музыкант и продюсер из Торонто, сочетающий soulful-вокал и бодрые ритмы в оригинальной музыке, которая звучит и в клубах, и в стриминге.",
+    "hero.lead": "Rod Roger — независимый автор-исполнитель и продюсер из Торонто. В студийных релизах и на местных концертах он сочетает энергичный рок-н-ролл с камерной акустической музыкой.",
     "hero.listenNow": "Слушать",
     "hero.live": "Live",
     "stats.years": "Лет творчества",
@@ -337,38 +314,35 @@ const translations = {
     "release.label": "НОВЫЙ РЕЛИЗ",
     "release.title": "In the Middle of The Day",
     "release.status": "Уже вышел",
-    "about.tag": "О нас",
-    "about.title": "Городские ночи, искренние эмоции и незабываемый ритм.",
-    "about.text": "Мы превращаем пульс Торонто в музыку с глубиной, движением и чувством.<br />Rod Roger создаёт захватывающие впечатления через концерты, события и сотрудничество, которые остаются в сердце слушателей.",
     "music.tag": "Музыка",
-    "music.title": "Последний звук",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "Кинематографический танцевальный сингл, в котором запечатлены энергия города и эмоциональная глубина.",
+    "track.oneText": "Кинематографичный сингл, передающий и яркую энергию города, и эмоциональную глубину.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "Тёплый, романтичный R&B-эпизод, созданный из наложенных мелодий и soulful текстур.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "Энергичный живой гимн для движения, ритма и незабываемых ночей.",
+    "track.twoText": "Энергичная рок-песня об эмоциональной борьбе и обретении силы, чтобы уйти из прошлых отношений.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "Рок-н-ролльный сингл, подчёркивающий его прямолинейный подход к написанию песен и повествовательный стиль.",
+    "video.tag": "Видео",
+    "video.previous": "Предыдущее видео",
+    "video.next": "Следующее видео",
     "shows.tag": "Выступления",
     "shows.title": "Live",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Вход 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "Live session",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Гостевой артист",
-    "contact.tag": "Контакты",
-    "contact.title": "Бронирования, сотрудничество и запросы на живое выступление."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "Билет 15$",
+    "show.paintedLadyDoors": "Вход 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   },
   pl: {
     "ui.languageLabel": "Język",
-    "nav.about": "O nas",
+    "listen.choosePlatform": "Wybierz platformę do słuchania",
+    "listen.back": "Wróć do muzyki",
+    "listen.notFound": "Nie znaleziono utworu",
     "nav.music": "Muzyka",
+    "nav.video": "Wideo",
     "nav.shows": "Występy",
-    "nav.contact": "Kontakt",
-    "cta.bookNow": "Rezerwuj",
     "hero.eyebrow": "TORONTO • LIVE • ORIGINAL",
     "hero.title": "Dźwięk, który porusza miasto.",
-    "hero.lead": "Rod Roger to muzyk i producent z Toronto, łączący soulful wokale z energicznymi bitami w autorskiej muzyce, która rezonuje w klubach i na platformach streamingowych.",
+    "hero.lead": "Rod Roger to niezależny autor piosenek i producent z Toronto, który łączy energetyczny rock and roll z kameralną muzyką akustyczną, zarówno w nagraniach studyjnych, jak i podczas lokalnych koncertów.",
     "hero.listenNow": "Słuchaj",
     "hero.live": "Na żywo",
     "stats.years": "Lat twórczości",
@@ -377,34 +351,32 @@ const translations = {
     "release.label": "NOWY WYDANIE",
     "release.title": "In the Middle of The Day",
     "release.status": "Już dostępne",
-    "about.tag": "O nas",
-    "about.title": "Nocne miasto, emocje i niezapomniany rytm.",
-    "about.text": "Przemieniamy puls Toronto w muzykę pełną głębi, ruchu i uczucia.<br />Rod Roger tworzy wciągające doświadczenia dzięki koncertom, wydarzeniom i współpracy, które zostają w sercach odbiorców.",
     "music.tag": "Muzyka",
-    "music.title": "Najnowszy dźwięk",
     "track.oneTitle": "In the Middle of The Day",
-    "track.oneText": "Cinematiczny singiel klubowy, który uchwyca energię miasta i emocjonalną głębię.",
+    "track.oneText": "Kinowy singiel, który oddaje zarówno tętniącą energię miasta, jak i emocjonalną głębię.",
     "track.twoTitle": "Goodbye, Lola!",
-    "track.twoText": "Ciepły, romantyczny moment R&B stworzony z nakładanych melodii i soulowych faktur.",
-    "track.threeTitle": "Neon Pulse",
-    "track.threeText": "Energetyczny hymn live stworzony do ruchu, rytmu i niezapomnianych nocy.",
+    "track.twoText": "Energetyczny rockowy utwór o emocjonalnej walce i odzyskiwaniu siły, by odejść z dawnej relacji.",
+    "track.threeTitle": "McDonald Avenue",
+    "track.threeText": "Rockandrollowy singiel podkreślający jego bezpośredni styl pisania piosenek i narracyjny charakter.",
+    "video.tag": "Wideo",
+    "video.previous": "Poprzedni film",
+    "video.next": "Następny film",
     "shows.tag": "Występy",
     "shows.title": "Na żywo",
-    "show.oneVenue": "Toronto • The Velvet Room",
-    "show.oneDetail": "Wejście 20:00",
-    "show.twoVenue": "Montreal • La Maison",
-    "show.twoDetail": "Sesja live",
-    "show.threeVenue": "New York • Skyline Stage",
-    "show.threeDetail": "Gościnny artysta",
-    "contact.tag": "Kontakt",
-    "contact.title": "Rezerwacje, współpraca i zapytania o występy live."
+    "show.paintedLadyDate": "DEC 05",
+    "show.paintedLadyVenue": "Toronto • The Painted Lady",
+    "show.paintedLadyTicket": "Bilet 15$",
+    "show.paintedLadyDoors": "Otwarcie drzwi 6:30 PM",
+    "show.paintedLadySet": "Roger 7 PM",
   }
 };
 
 document.addEventListener("DOMContentLoaded", () => {
   const defaultLanguage = "en";
+  const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
+  const initialLanguage = translations[requestedLanguage] ? requestedLanguage : defaultLanguage;
   const languageSelect = document.getElementById("language-select");
-  const translatableElements = document.querySelectorAll("[data-i18n]");
+  const translatableElements = document.querySelectorAll("[data-i18n], [data-i18n-aria-label]");
   const navLinks = document.querySelectorAll(".nav-links a");
   const menuToggle = document.querySelector(".menu-toggle");
   const siteHeader = document.querySelector(".site-header");
@@ -451,6 +423,11 @@ document.addEventListener("DOMContentLoaded", () => {
       if (text) {
         element.innerHTML = text;
       }
+
+      const ariaLabelKey = element.dataset.i18nAriaLabel;
+      if (ariaLabelKey && dictionary[ariaLabelKey]) {
+        element.setAttribute("aria-label", dictionary[ariaLabelKey]);
+      }
     });
 
     navLinks.forEach((link) => {
@@ -464,6 +441,15 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  document.querySelectorAll("[data-listen-track]").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      const destination = new URL(link.href, window.location.href);
+      destination.searchParams.set("lang", languageSelect?.value || defaultLanguage);
+      window.location.href = destination.href;
+    });
+  });
+
   const year = new Date().getFullYear();
   const footer = document.querySelector(".site-footer p");
 
@@ -472,9 +458,167 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   if (languageSelect) {
-    languageSelect.value = defaultLanguage;
+    languageSelect.value = initialLanguage;
   }
-  applyLanguage(defaultLanguage);
+  applyLanguage(initialLanguage);
+
+  const listenTitle = document.getElementById("listen-track-title");
+  if (listenTitle) {
+    const trackId = new URLSearchParams(window.location.search).get("track");
+    const tracks = {
+      "middle-day": {
+        titleKey: "track.oneTitle",
+        youtube: "https://www.youtube.com/watch?v=CIYh8e9pB0k",
+        spotify: "https://open.spotify.com/intl-ja/track/21ECOuXddLOLc8OcpuVStI"
+      },
+      "goodbye-lola": {
+        titleKey: "track.twoTitle",
+        youtube: "https://www.youtube.com/watch?v=XHLquWhCO20",
+        spotify: "https://open.spotify.com/intl-ja/album/1exOazivaqbEcN9zpCoCC0"
+      },
+      "mcdonald-avenue": {
+        titleKey: "track.threeTitle",
+        youtube: "https://www.youtube.com/watch?v=fB4M47EcQjE",
+        spotify: "https://open.spotify.com/intl-ja/track/5M5zu4K5eX1L9QBlXonNEw"
+      }
+    };
+    const track = tracks[trackId];
+    const platformLinks = document.querySelector(".listen-platforms");
+    const notFound = document.getElementById("listen-not-found");
+
+    if (track) {
+      listenTitle.dataset.i18n = track.titleKey;
+      listenTitle.textContent = translations[initialLanguage][track.titleKey];
+      document.getElementById("listen-youtube").href = track.youtube;
+      document.getElementById("listen-spotify").href = track.spotify;
+    } else {
+      listenTitle.dataset.i18n = "listen.notFound";
+      listenTitle.textContent = translations[initialLanguage]["listen.notFound"];
+      platformLinks.hidden = true;
+      notFound.hidden = false;
+    }
+  }
+
+  const videoCarousel = document.querySelector(".video-carousel");
+  const videoTitle = videoCarousel?.querySelector(".video-title");
+  const videoItems = [
+    { id: "XHLquWhCO20", title: "Goodbye, Lola!" },
+    { id: "CIYh8e9pB0k", title: "In the Middle of The Day" },
+    { id: "fB4M47EcQjE", title: "McDonald Avenue" }
+  ];
+  let activeVideoIndex = 0;
+
+  if (videoCarousel && videoTitle && videoItems.length > 0) {
+    const videoPlayer = videoCarousel.querySelector(".video-player");
+    const videoFrames = new Map();
+
+    function syncVideoFrames() {
+      const previousIndex = (activeVideoIndex - 1 + videoItems.length) % videoItems.length;
+      const nextIndex = (activeVideoIndex + 1) % videoItems.length;
+      const visibleIndexes = new Set([activeVideoIndex, previousIndex, nextIndex]);
+
+      visibleIndexes.forEach((index) => {
+        if (videoFrames.has(index)) {
+          return;
+        }
+
+        const video = videoItems[index];
+        const frame = document.createElement("iframe");
+        frame.className = "video-frame";
+        frame.src = `https://www.youtube.com/embed/${video.id}?playsinline=1&rel=0&enablejsapi=1`;
+        frame.title = video.title;
+        frame.setAttribute("aria-hidden", "true");
+        frame.tabIndex = -1;
+        frame.loading = "eager";
+        frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.allowFullscreen = true;
+        videoPlayer.append(frame);
+        videoFrames.set(index, frame);
+      });
+
+      videoFrames.forEach((frame, index) => {
+        if (!visibleIndexes.has(index)) {
+          frame.remove();
+          videoFrames.delete(index);
+          return;
+        }
+
+        const isActive = index === activeVideoIndex;
+        frame.classList.toggle("is-active", isActive);
+        frame.setAttribute("aria-hidden", String(!isActive));
+        frame.tabIndex = isActive ? 0 : -1;
+      });
+    }
+
+    syncVideoFrames();
+
+    function showVideo(index, direction = 0) {
+      const previousFrame = videoFrames.get(activeVideoIndex);
+      previousFrame.contentWindow?.postMessage(
+        JSON.stringify({ event: "command", func: "pauseVideo", args: [] }),
+        "https://www.youtube.com"
+      );
+      activeVideoIndex = (index + videoItems.length) % videoItems.length;
+      const video = videoItems[activeVideoIndex];
+      syncVideoFrames();
+      videoTitle.textContent = video.title;
+
+      if (videoPlayer && direction !== 0) {
+        videoPlayer.classList.remove("slide-in-left", "slide-in-right");
+        void videoPlayer.offsetWidth;
+        videoPlayer.classList.add(direction > 0 ? "slide-in-right" : "slide-in-left");
+        videoPlayer.onanimationend = () => {
+          videoPlayer.classList.remove("slide-in-left", "slide-in-right");
+          videoPlayer.onanimationend = null;
+        };
+      }
+    }
+
+    videoCarousel.querySelectorAll(".video-button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const direction = Number(button.dataset.videoDirection);
+        showVideo(activeVideoIndex + direction, direction);
+      });
+    });
+
+    videoCarousel.addEventListener("keydown", (event) => {
+      if (event.target.closest(".video-button")) {
+        return;
+      }
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        showVideo(activeVideoIndex - 1, -1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        showVideo(activeVideoIndex + 1, 1);
+      }
+    });
+
+    const videoCaption = videoCarousel.querySelector(".video-caption");
+    let touchStartX = null;
+
+    videoCaption.addEventListener("pointerdown", (event) => {
+      touchStartX = event.pointerType === "touch" ? event.clientX : null;
+      if (touchStartX !== null) {
+        videoCaption.setPointerCapture(event.pointerId);
+      }
+    });
+    videoCaption.addEventListener("pointerup", (event) => {
+      if (touchStartX === null) {
+        return;
+      }
+      const distance = event.clientX - touchStartX;
+      if (Math.abs(distance) > 48) {
+        const direction = distance < 0 ? 1 : -1;
+        showVideo(activeVideoIndex + direction, direction);
+      }
+      touchStartX = null;
+    });
+    videoCaption.addEventListener("pointercancel", () => {
+      touchStartX = null;
+    });
+  }
 
   const isMobile = navigator.userAgentData?.mobile === true
     || /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Choose where to listen to Rod Roger's music." />
+    <title>Listen | Rod Roger</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="index.html#music" aria-label="Rod Roger">
+          <span class="brand-name">Rod</span>
+          <span class="brand-name brand-name-small">Roger</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav-links" id="primary-navigation" aria-label="Main menu">
+          <a href="index.html#music" data-i18n="nav.music">Music</a>
+          <a href="index.html#videos" data-i18n="nav.video">Video</a>
+          <a href="index.html#shows" data-i18n="nav.shows">Shows</a>
+        </nav>
+        <div class="lang-switcher" aria-label="Language switcher">
+          <label class="lang-select-wrap" for="language-select">
+            <span class="lang-label" data-i18n="ui.languageLabel">Language</span>
+            <select id="language-select" aria-label="Select language">
+              <option value="de">Deutsch</option>
+              <option value="en" selected>English</option>
+              <option value="es">Español</option>
+              <option value="fr">Français</option>
+              <option value="it">Italiano</option>
+              <option value="ja">日本語</option>
+              <option value="ko">한국어</option>
+              <option value="pl">Polski</option>
+              <option value="ru">Русский</option>
+              <option value="zh">中文</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </header>
+    <main class="listen-main">
+      <section class="listen-card" aria-labelledby="listen-track-title">
+        <h1 id="listen-track-title" data-i18n="listen.notFound">Track not found</h1>
+        <p class="listen-prompt" data-i18n="listen.choosePlatform">Choose a platform</p>
+        <div class="listen-platforms">
+          <a id="listen-youtube" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a id="listen-spotify" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Spotify</a>
+        </div>
+        <p id="listen-not-found" class="listen-not-found" data-i18n="listen.notFound" hidden>Track not found</p>
+        <a class="listen-back" href="index.html#music" data-i18n="listen.back">Back to music</a>
+      </section>
+    </main>
+  </body>
+</html>

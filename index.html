@@ -6,7 +6,7 @@
     <title>Rod Roger | Toronto Music</title>
     <meta
       name="description"
-      content="Rod Roger is a Toronto-based musician and producer creating original music, live performances, and collaborations."
+      content="Rod Roger is a Toronto-based independent singer-songwriter and producer who blends energetic rock and roll with intimate acoustic music through both studio releases and local live performances."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,10 +35,9 @@
           <span></span>
         </button>
         <nav class="nav-links" id="primary-navigation" aria-label="Main menu">
-          <a href="#about" data-i18n="nav.about">About</a>
           <a href="#music" data-i18n="nav.music">Music</a>
+          <a href="#videos" data-i18n="nav.video">Video</a>
           <a href="#shows" data-i18n="nav.shows">Shows</a>
-          <a href="#contact" data-i18n="nav.contact">Contact</a>
         </nav>
         <div class="lang-switcher" aria-label="Language switcher">
           <label class="lang-select-wrap" for="language-select">
@@ -57,7 +56,6 @@
             </select>
           </label>
         </div>
-        <a class="btn btn-primary" href="#contact" data-i18n="cta.bookNow">Book Now</a>
       </div>
     </header>
 
@@ -69,7 +67,7 @@
             <p class="eyebrow" data-i18n="hero.eyebrow">TORONTO • LIVE • ORIGINAL</p>
             <h1 data-i18n="hero.title">Sound that moves the city.</h1>
             <p class="lead" data-i18n="hero.lead">
-              Rod Roger is a Toronto-based musician and producer. Blending soulful vocals with uplifting beats to create original music that resonates in clubs and on streaming platforms.
+              Rod Roger is a Toronto-based independent singer-songwriter and producer who blends energetic rock and roll with intimate acoustic music through both studio releases and local live performances.
             </p>
             <div class="hero-actions">
               <a class="btn btn-primary" href="#music" data-i18n="hero.listenNow">Listen Now</a>
@@ -94,39 +92,44 @@
         </div>
       </section>
 
-      <section id="about" class="section">
-        <div class="container two-col">
-          <div>
-            <p class="section-tag" data-i18n="about.tag">About</p>
-            <h2 data-i18n="about.title">City nights, raw emotion, and unforgettable rhythm.</h2>
-          </div>
-          <p data-i18n="about.text">
-            We turn the pulse of Toronto into music with depth, movement, and feeling.<br />
-            Rod Roger creates immersive experiences through concerts, events, and collaborations that connect with audiences on an emotional level.
-          </p>
-        </div>
-      </section>
-
       <section id="music" class="section muted">
         <div class="container">
           <p class="section-tag" data-i18n="music.tag">Music</p>
-          <h2 data-i18n="music.title">Latest sound</h2>
           <div class="card-grid">
             <article class="feature-card">
               <span class="icon">01</span>
-              <h3 data-i18n="track.oneTitle">In the Middle of The Day</h3>
-              <p data-i18n="track.oneText">A cinematic dance-floor single that captures city energy and emotional depth.</p>
+              <h3><a class="track-title-link" href="listen.html?track=middle-day" data-listen-track data-i18n="track.oneTitle">In the Middle of The Day</a></h3>
+              <p data-i18n="track.oneText">A cinematic single that captures both vibrant city energy and emotional depth</p>
             </article>
             <article class="feature-card">
               <span class="icon">02</span>
-              <h3 data-i18n="track.twoTitle">Goodbye, Lola!</h3>
-              <p data-i18n="track.twoText">A warm, romantic R&B moment shaped by layered melodies and soulful textures.</p>
+              <h3><a class="track-title-link" href="listen.html?track=goodbye-lola" data-listen-track data-i18n="track.twoTitle">Goodbye, Lola!</a></h3>
+              <p data-i18n="track.twoText">energetic rock song that captures the emotional struggle and eventual empowerment of walking away from a past relationship.</p>
             </article>
             <article class="feature-card">
               <span class="icon">03</span>
-              <h3 data-i18n="track.threeTitle">Neon Pulse</h3>
-              <p data-i18n="track.threeText">An uplift-driven live anthem built for movement, rhythm, and unforgettable nights.</p>
+              <h3 class="track-title-case"><a class="track-title-link" href="listen.html?track=mcdonald-avenue" data-listen-track data-i18n="track.threeTitle">McDonald Avenue</a></h3>
+              <p data-i18n="track.threeText">A rock and roll single that highlights his straightforward songwriting and narrative style</p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="videos" class="section">
+        <div class="container">
+          <p class="section-tag" data-i18n="video.tag">Video</p>
+          <div class="video-carousel" role="region" aria-roledescription="carousel" aria-label="Music videos" tabindex="0">
+            <div class="video-stage">
+              <button class="video-button" type="button" data-video-direction="-1" data-i18n-aria-label="video.previous" aria-label="Previous video">&larr;</button>
+              <div class="video-player">
+              </div>
+              <button class="video-button" type="button" data-video-direction="1" data-i18n-aria-label="video.next" aria-label="Next video">&rarr;</button>
+            </div>
+            <div class="video-controls">
+              <div class="video-caption" aria-live="polite">
+                <h3 class="video-title">Goodbye, Lola!</h3>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -138,38 +141,19 @@
           <div class="show-list">
             <div class="show-item">
               <div>
-                <p class="date">NOV 18</p>
-                <h3 data-i18n="show.oneVenue">Toronto • The Velvet Room</h3>
+                <p class="date" data-i18n="show.paintedLadyDate">DEC 05</p>
+                <h3 data-i18n="show.paintedLadyVenue">Toronto • The Painted Lady</h3>
               </div>
-              <span data-i18n="show.oneDetail">Doors 8:00 PM</span>
-            </div>
-            <div class="show-item">
-              <div>
-                <p class="date">DEC 02</p>
-                <h3 data-i18n="show.twoVenue">Montreal • La Maison</h3>
+              <div class="show-details">
+                <span data-i18n="show.paintedLadyTicket">TICKET 15$</span>
+                <span data-i18n="show.paintedLadyDoors">Door 6:30 PM</span>
+                <span data-i18n="show.paintedLadySet">Roger 7 PM</span>
               </div>
-              <span data-i18n="show.twoDetail">Live Session</span>
-            </div>
-            <div class="show-item">
-              <div>
-                <p class="date">DEC 21</p>
-                <h3 data-i18n="show.threeVenue">New York • Skyline Stage</h3>
-              </div>
-              <span data-i18n="show.threeDetail">Featured Artist</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="contact" class="section cta-section">
-        <div class="container cta-box">
-          <div>
-            <p class="section-tag" data-i18n="contact.tag">Contact</p>
-            <h2 data-i18n="contact.title">Bookings, collaborations, and live requests.</h2>
-          </div>
-          <a class="btn btn-primary" href="mailto:bookings@rodolfoandroger.com">bookings@rodolfoandroger.com</a>
-        </div>
-      </section>
     </main>
 
     <footer class="site-footer">
