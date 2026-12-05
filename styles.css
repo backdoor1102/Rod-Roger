@@ -214,7 +214,7 @@ img {
 .hero-grid {
   position: relative;
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1fr;
   align-items: center;
   gap: 48px;
 }
@@ -341,7 +341,7 @@ img {
   top: 50%;
   left: 50%;
   color: rgba(247, 243, 233, 0.68);
-  content: "RR";
+  content: "";
   font-family: "Bebas Neue", Impact, sans-serif;
   font-size: clamp(12rem, 27vw, 20rem);
   line-height: 0.8;
@@ -615,11 +615,17 @@ img {
   padding: 28px 24px;
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
   transition: transform 0.25s ease, border-color 0.25s ease;
+  cursor: pointer;
 }
 
 .feature-card:hover {
   border-top-color: var(--secondary);
   transform: translateY(-6px);
+}
+
+.feature-card:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 4px;
 }
 
 .feature-card h3 {

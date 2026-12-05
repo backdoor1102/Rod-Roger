@@ -450,6 +450,26 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  document.querySelectorAll(".feature-card[data-track-url]").forEach((card) => {
+    const openTrack = () => {
+      const destination = new URL(card.dataset.trackUrl, window.location.href);
+      destination.searchParams.set("lang", languageSelect?.value || defaultLanguage);
+      window.location.href = destination.href;
+    };
+
+    card.addEventListener("click", (event) => {
+      if (!event.target.closest("a")) {
+        openTrack();
+      }
+    });
+    card.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openTrack();
+      }
+    });
+  });
+
   const year = new Date().getFullYear();
   const footer = document.querySelector(".site-footer p");
 
