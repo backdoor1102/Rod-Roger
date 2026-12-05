@@ -545,13 +545,21 @@ document.addEventListener("DOMContentLoaded", () => {
         const video = videoItems[index];
         const frame = document.createElement("iframe");
         frame.className = "video-frame";
-        frame.src = `https://www.youtube.com/embed/${video.id}?playsinline=1&rel=0&enablejsapi=1`;
+        const embedParams = new URLSearchParams({
+          playsinline: "1",
+          rel: "0",
+          enablejsapi: "1"
+        });
+        if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+          embedParams.set("origin", window.location.origin);
+        }
+        frame.src = `https://www.youtube-nocookie.com/embed/${video.id}?${embedParams}`;
         frame.title = video.title;
         frame.setAttribute("aria-hidden", "true");
         frame.tabIndex = -1;
         frame.loading = "eager";
         frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.referrerPolicy = "strict-origin";
         frame.allowFullscreen = true;
         videoPlayer.append(frame);
         videoFrames.set(index, frame);
@@ -577,7 +585,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const previousFrame = videoFrames.get(activeVideoIndex);
       previousFrame.contentWindow?.postMessage(
         JSON.stringify({ event: "command", func: "pauseVideo", args: [] }),
-        "https://www.youtube.com"
+        "https://www.youtube-nocookie.com"
       );
       activeVideoIndex = (index + videoItems.length) % videoItems.length;
       const video = videoItems[activeVideoIndex];
