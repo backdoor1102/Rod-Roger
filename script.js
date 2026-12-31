@@ -646,6 +646,35 @@ document.addEventListener("DOMContentLoaded", () => {
     videoCaption.addEventListener("pointercancel", () => {
       touchStartX = null;
     });
+
+    videoPlayer.querySelectorAll(".video-swipe-zone").forEach((zone) => {
+      let swipeStart = null;
+
+      zone.addEventListener("pointerdown", (event) => {
+        if (event.pointerType !== "touch") {
+          return;
+        }
+        swipeStart = { x: event.clientX, y: event.clientY };
+        zone.setPointerCapture(event.pointerId);
+      });
+
+      zone.addEventListener("pointerup", (event) => {
+        if (!swipeStart) {
+          return;
+        }
+        const deltaX = event.clientX - swipeStart.x;
+        const deltaY = event.clientY - swipeStart.y;
+        if (Math.abs(deltaX) > 40 && Math.abs(deltaX) > Math.abs(deltaY)) {
+          const direction = deltaX < 0 ? 1 : -1;
+          showVideo(activeVideoIndex + direction, direction);
+        }
+        swipeStart = null;
+      });
+
+      zone.addEventListener("pointercancel", () => {
+        swipeStart = null;
+      });
+    });
   }
 
   const isMobile = navigator.userAgentData?.mobile === true
