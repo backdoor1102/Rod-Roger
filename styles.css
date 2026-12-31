@@ -860,10 +860,25 @@ img {
     width: 100%;
   }
 
-  .footer-row,
+  .footer-row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
   .show-item {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .footer-row p {
+    margin: 0;
+  }
+
+  .socials {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .show-details {
@@ -1009,11 +1024,11 @@ img {
   }
 
   .brand-name {
-    font-size: clamp(1.25rem, 6vw, 1.7rem);
+    font-size: clamp(1.5rem, 7vw, 1.9rem);
   }
 
   .brand-name-small {
-    font-size: clamp(1.15rem, 5.5vw, 1.5rem);
+    font-size: clamp(1.4rem, 6.5vw, 1.75rem);
   }
 
   .section {
