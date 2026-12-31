@@ -877,8 +877,9 @@ img {
 
   .socials {
     width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: clamp(0px, 1.5vw, 8px);
   }
 
   .show-details {
@@ -1004,6 +1005,23 @@ img {
 }
 
 @media (max-width: 560px) {
+  .socials {
+    gap: 0;
+  }
+
+  .socials a {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    height: 36px;
+  }
+
+  .socials svg {
+    width: clamp(16px, 5vw, 20px);
+    height: clamp(16px, 5vw, 20px);
+    flex-basis: clamp(16px, 5vw, 20px);
+  }
+
   .video-stage {
     grid-template-columns: 44px minmax(0, 1fr) 44px;
     gap: 8px;
@@ -1024,11 +1042,11 @@ img {
   }
 
   .brand-name {
-    font-size: clamp(1.5rem, 7vw, 1.9rem);
+    font-size: clamp(1.75rem, 8vw, 2.15rem);
   }
 
   .brand-name-small {
-    font-size: clamp(1.4rem, 6.5vw, 1.75rem);
+    font-size: clamp(1.65rem, 7.5vw, 2rem);
   }
 
   .section {
