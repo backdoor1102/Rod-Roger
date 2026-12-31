@@ -698,3 +698,12 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
+const navigationEntry = performance.getEntriesByType("navigation")[0];
+if (document.querySelector(".hero") && navigationEntry?.type === "reload") {
+  window.addEventListener("pageshow", () => {
+    document.documentElement.style.scrollBehavior = "auto";
+    window.scrollTo(0, 0);
+    document.documentElement.style.removeProperty("scroll-behavior");
+  }, { once: true });
+}
